@@ -1,0 +1,45 @@
+# LinkedIn Outreach Agent Configuration
+
+# AI Provider Settings
+provider: "ollama"  # Options: "openai", "ollama", or "grok"
+model: "llama3.1"   # Default model (use "llama3.1" for Ollama, "gpt-4o-mini" for OpenAI)
+openai_api_key: ""  # Your OpenAI API key (optional, can also use OPENAI_API_KEY in .env)
+grok_api_key: ""    # Your Grok API key (optional, can also use GROK_API_KEY in .env)
+
+# Your Company/Service Information
+company:
+  name: "Thinker Media Group"
+  service: "Market Research, Thought Leadership & Demand Generation"
+  value_proposition: "We help technology and business leaders accelerate growth by providing actionable insights, executive-level thought leadership, and targeted sales enablement strategies."
+  your_name: "Subhashini Uniyal"
+  your_title: "Founder & Chief Strategy Officer"
+  website: "https://thinkermediagroup.com"
+  
+# Target Audience (helps refine messaging)
+target_audience:
+  industries: ["Technology", "SaaS", "Consulting", "Professional Services"]
+  roles: ["CEO", "Founder", "VP", "Director", "Head of"]
+  company_size: ["50-200", "200-500"]
+  
+# Message Generation Settings
+# User prefers Variant 2 style: professional, traditional, experience-focused
+message_style:
+  tone: "professional and traditional"
+  length: "medium"
+  include_cta: true
+  cta_type: "soft"
+  personalization_level: "high"
+  
+# Data Collection Configuration
+data_collection:
+  method: "manual"
+  
+# Rate Limiting (for API calls)
+rate_limiting:
+  requests_per_minute: 20
+  delay_between_requests: 3
+  
+# Quality Controls
+quality:
+  min_personalization_score: 6
+  require_specific_hook: true

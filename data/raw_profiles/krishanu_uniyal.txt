@@ -1,0 +1,54 @@
+Krishanu Uniyal
+Data Engineer
+Associate Principal Data Engineer at Aegon Life
+Pune, Maharashtra, India
+500+ connections
+
+About:
+Building softwares that provide Data solution.
+Worked in Banking, Healthcare and Insurance.
+AWS / Spark / Python / SQL
+
+Experience:
+
+Aegon Life | Full-time · 6 yrs 4 mos
+- Associate Principal Data Engineer (Jul 2023 - Present · 2 yrs 8 mos)
+- Senior Data Engineer (Nov 2019 - Jun 2023 · 3 yrs 8 mos)
+  Location: Pune/Pimpri-Chinchwad Area
+
+Blazeclan Technologies | 1 yr 5 mos | Pune, Maharashtra, India
+- Senior Cloud Engineer (May 2019 - Oct 2019 · 6 mos)
+  Undertook Project as ETL lead for Bajaj Housing Financial Limited (BHFL). 
+  Requirement was to build their independent Data Lake on cloud from parent company BFD. 
+  Worked with AWS analytics services like RDS, DMS, Aurora, Glue, Lambda, S3.
+  
+- Cloud Engineer (Jun 2018 - May 2019 · 1 yr)
+  Started working with banking customer ANZ (Australia and New Zealand Bank), 
+  building central Data Lake and to generate Business Insights. 
+  Key responsibilities involved designing Data Model, Data Pipeline for Historical 
+  and Incremental data, using AWS services like EC2, Redshift, EMR, Lambda, Matillion, SQS, SNS.
+
+Cognizant | Full-time · 2 yrs 8 mos
+- Programmer Analyst (Nov 2016 - Jun 2018 · 1 yr 8 mos) | Pune/Pimpri-Chinchwad Area
+- Programmer Analyst Trainee (Nov 2015 - Oct 2016 · 1 yr) | Pune Area, India
+
+Oil and Natural Gas Corporation Ltd | Internship
+- Summer Intern (Jul 2014 - Aug 2014 · 2 mos) | Dehra Dun, Uttarakhand, India
+
+Education:
+Galgotias University
+B.tech, Computer Science (2011 - 2015)
+Grade: CGPA 7.7
+
+Skills:
+PySpark, Amazon Web Services (AWS), and 16+ other skills
+
+Languages:
+- English: Full professional proficiency
+- Hindi: Native or bilingual proficiency
+
+Interests/Following:
+- Akshat Shrivastava (Founder@Wisdom Hatch | Full time Investor)
+- DJ Patil (former U.S Chief Data Scientist)
+
+Open to work: Senior Data Engineer roles

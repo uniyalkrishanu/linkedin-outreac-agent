@@ -1,0 +1,27 @@
+John Doe
+VP of Engineering at TechStartup Inc.
+San Francisco Bay Area
+
+About:
+Passionate engineering leader with 15 years of experience building and scaling high-performing teams. 
+Currently leading engineering at TechStartup as we scale from 20 to 100+ engineers.
+
+Recent Activity:
+- Posted about challenges in microservices migration
+- Shared thoughts on team velocity during architectural changes
+- Presented at EngineeringConf 2024 on "Scaling Teams Without Losing Culture"
+
+Experience:
+VP of Engineering | TechStartup Inc. | 2022 - Present
+- Leading engineering organization through hypergrowth
+- Migrating monolith to microservices architecture
+- Building out platform team and DevOps practices
+
+Director of Engineering | BigTech Corp | 2018 - 2022
+- Managed 5 engineering teams (40+ engineers)
+- Led cloud migration initiative
+- Improved deployment frequency from monthly to daily
+
+Skills:
+Engineering Leadership, Microservices, Cloud Architecture, Team Building, 
+Technical Strategy, Agile, DevOps, Platform Engineering
